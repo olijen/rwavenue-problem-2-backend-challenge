@@ -1,0 +1,9 @@
+node_modules/
+backend/node_modules/
+backend/frontend/node_modules/
+
+!.env.example
+
+.idea/
+.DS_Store
+config.bat
